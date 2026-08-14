@@ -1,0 +1,6 @@
+{
+  "name": "Amaya Experience",
+  "description": "Official website, online ordering, and Swiggy table booking for Amaya Experience Japanese & Pan-Asian Bistro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
